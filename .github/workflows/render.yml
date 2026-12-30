@@ -1,0 +1,97 @@
+name: Render Blocky 3D Story
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install ffmpeg and Chrome runtime libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64
+
+      - name: Install Node dependencies and headless Chromium
+        run: |
+          npm ci --no-audit --no-fund
+          npx --no-install remotion browser ensure
+
+      - name: Prepare audio and bundle Remotion composition
+        run: |
+          mkdir -p public/audio out
+          ffmpeg -y -v error -i audio/drum-sunrise.m4a -ar 48000 -ac 1 public/audio/drum-sunrise.wav
+          npx --no-install remotion bundle src/index.ts --out-dir=out/bundle
+
+      - name: Render 720x960 @ 30fps CRF 16 MP4 (swangle)
+        run: |
+          npx --no-install remotion render out/bundle Final out/video_muted.mp4 \
+            --props=projects/drum-sunrise/final.json \
+            --gl=swangle \
+            --crf=16 \
+            --concurrency=3 \
+            --timeout=180000 \
+            --muted
+
+      - name: Mux mixed audio, verify zero decode errors, and build preview sheet
+        run: |
+          ffmpeg -y -v error \
+            -i out/video_muted.mp4 -i audio/drum-sunrise.m4a \
+            -map 0:v:0 -map 1:a:0 -c:v copy -c:a copy -movflags +faststart \
+            out/drum-sunrise.mp4
+          ffmpeg -v error -xerror -i out/drum-sunrise.mp4 -f null -
+          ffprobe -v error -show_entries format=duration,size,bit_rate -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of json out/drum-sunrise.mp4 | tee out/ffprobe.json
+          TOTAL=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of default=nw=1:nk=1 out/drum-sunrise.mp4)
+          STEP=$(( TOTAL / 12 ))
+          if [ "$STEP" -lt 1 ]; then STEP=1; fi
+          ffmpeg -y -v error -i out/drum-sunrise.mp4 -vf "select='not(mod(n,${STEP}))',scale=300:400,tile=4x3" -fps_mode vfr -frames:v 1 -q:v 3 out/preview_sheet.jpg
+          ls -lh out/drum-sunrise.mp4 out/preview_sheet.jpg
+
+      - name: Upload MP4 and preview sheet artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: drum-sunrise-video
+          path: |
+            out/drum-sunrise.mp4
+            out/preview_sheet.jpg
+            out/ffprobe.json
+          retention-days: 90
+
+      - name: Publish GitHub Release v1.0 with direct MP4 download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete v1.0 --yes 2>/dev/null || true
+          git push origin :refs/tags/v1.0 2>/dev/null || true
+          cat <<'NOTES' > /tmp/release_notes.md
+          Rendered automatically on GitHub Actions (`720x960 @ 30fps`, H.264 High CRF 16 + AAC 192k).
+
+          - Exact 22 classic Roblox faces verbatim, zero face switching while talking
+          - Hand-attached persistent 3D props (`Avatar.handAnchor`)
+          - Real ballistic gravity drop, bounce, roll, upright settle, and pickup (`propDrop`)
+          - Zero fingers anywhere in script or models
+
+          Subscribe to Modifyy x on youtube
+          NOTES
+          gh release create v1.0 \
+            out/drum-sunrise.mp4 \
+            out/preview_sheet.jpg \
+            projects/drum-sunrise/script.txt \
+            --target main \
+            --title "The Cliff Kingdom Where The Sun Only Rises On Beat (v1.0)" \
+            --notes-file /tmp/release_notes.md
