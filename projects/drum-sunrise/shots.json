@@ -1,0 +1,5627 @@
+{
+  "fps": 30,
+  "width": 720,
+  "height": 960,
+  "cast": {
+    "hero": {
+      "skin": "#f4c89b",
+      "hair": {
+        "style": "spikyTop",
+        "color": "#2c2018"
+      },
+      "scarf": "#f6ecd8",
+      "outfit": {
+        "torso": {
+          "kind": "varsity",
+          "color": "#c8461e",
+          "strip": "#f8f2e4",
+          "trim": "#242830"
+        },
+        "sleeves": {
+          "color": "#c8461e",
+          "length": 0.9,
+          "cuff": "#f4ecd8"
+        },
+        "legs": {
+          "color": "#26344a",
+          "length": 1.0,
+          "shoes": "#f0ece4"
+        }
+      }
+    },
+    "rival": {
+      "skin": "#dfa97e",
+      "hair": {
+        "style": "spikyTop",
+        "color": "#261c16"
+      },
+      "scarf": "#c8241c",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#2c5084",
+          "trim": "#d8a83c"
+        },
+        "sleeves": {
+          "color": "#2c5084",
+          "length": 0.85,
+          "cuff": "#d8a83c"
+        },
+        "legs": {
+          "color": "#38322c",
+          "length": 1.0,
+          "shoes": "#261c16"
+        }
+      }
+    },
+    "guard": {
+      "skin": "#d49a6e",
+      "hair": {
+        "style": "beanie",
+        "color": "#b48232"
+      },
+      "scarf": "#8c2018",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#6e3864",
+          "trim": "#c89a38"
+        },
+        "sleeves": {
+          "color": "#6e3864",
+          "length": 0.8
+        },
+        "legs": {
+          "color": "#3c3028",
+          "length": 1.0,
+          "shoes": "#281e18"
+        }
+      }
+    },
+    "elder": {
+      "skin": "#e6b88e",
+      "hair": {
+        "style": "curly",
+        "color": "#ece8e0"
+      },
+      "scarf": "#9c6e38",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#524436",
+          "trim": "#cca048"
+        },
+        "sleeves": {
+          "color": "#524436",
+          "length": 0.9,
+          "cuff": "#b48838"
+        },
+        "legs": {
+          "color": "#342d26",
+          "length": 1.0,
+          "shoes": "#241d18"
+        }
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "01_storyTown",
+      "frames": 145,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 6,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            },
+            {
+              "clip": "shrugOut",
+              "at": 65
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.2,
+              6.2,
+              17.5
+            ],
+            "target": [
+              0.0,
+              4.4,
+              -2.0
+            ]
+          },
+          {
+            "f": 145,
+            "pos": [
+              -1.2,
+              4.6,
+              11.4
+            ],
+            "target": [
+              0.0,
+              3.5,
+              2.0
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02_storyTown",
+      "frames": 98,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 98,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 98,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "03_storyTown",
+      "frames": 101,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 101,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.15,
+          "mood": "alright",
+          "seed": 1862
+        }
+      ]
+    },
+    {
+      "id": "04_storyTown",
+      "frames": 102,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 102,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "05_storyTown",
+      "frames": 92,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 92,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 92,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "06_storyTown",
+      "frames": 80,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 80,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.15,
+          "mood": "alright",
+          "seed": 1865
+        }
+      ]
+    },
+    {
+      "id": "07_storyTown",
+      "frames": 134,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 134,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "08_storyTown",
+      "frames": 151,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 151,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 151,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "09_storyTown",
+      "frames": 100,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 100,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10_storyTown",
+      "frames": 153,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 153,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11_storyTown",
+      "frames": 97,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 97,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 97,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "12_storyTown",
+      "frames": 113,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 113,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "13_storyTown",
+      "frames": 116,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "furious_george"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 116,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "14_storyTown",
+      "frames": 132,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "NIGHT_EMBER",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 132,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.2,
+            1.8
+          ],
+          "yaw": -42,
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 132,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.45,
+          "mood": "alright",
+          "seed": 1873
+        }
+      ]
+    },
+    {
+      "id": "15_storyTown",
+      "frames": 106,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "stare"
+            }
+          ],
+          "blink": false
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 40,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              4.1,
+              8.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ]
+          },
+          {
+            "f": 106,
+            "pos": [
+              0.0,
+              4.1,
+              7.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "16_storyTown",
+      "frames": 82,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 82,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "17_storyTown",
+      "frames": 93,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "panicFlail",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "absolutely_shocked"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "panicFlail",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dustPuff",
+          "pos": [
+            0.0,
+            0.6,
+            1.8
+          ],
+          "start": 8
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 93,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 4,
+            "f1": 48,
+            "ampDeg": [
+              1.2,
+              0.9
+            ],
+            "mode": "random"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.15,
+          "mood": "shocked",
+          "seed": 1876
+        }
+      ]
+    },
+    {
+      "id": "18_storyTown",
+      "frames": 114,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 114,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "19_storyTown",
+      "frames": 80,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 80,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20_storyTown",
+      "frames": 81,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 81,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 81,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "21_storyTown",
+      "frames": 135,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.2,
+            1.8
+          ],
+          "yaw": -42,
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 135,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "22_storyTown",
+      "frames": 75,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 75,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "23_storyTown",
+      "frames": 150,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 150,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 150,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "24_storyTown",
+      "frames": 138,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 138,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "25_storyTown",
+      "frames": 124,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.2,
+            1.8
+          ],
+          "yaw": -42,
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 124,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "26_storyTown",
+      "frames": 130,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 130,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "embers",
+          "area": [
+            -5,
+            -4,
+            5,
+            4
+          ],
+          "count": 42
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 130,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "27_storyTown",
+      "frames": 41,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "stare"
+            }
+          ],
+          "blink": false
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 40,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              4.1,
+              8.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ]
+          },
+          {
+            "f": 41,
+            "pos": [
+              0.0,
+              4.1,
+              7.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "28_storyTown",
+      "frames": 70,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 70,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "29_storyTown",
+      "frames": 116,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 116,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 116,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "30_storyTown",
+      "frames": 66,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 66,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "31_storyTown",
+      "frames": 106,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 106,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "32_storyTown",
+      "frames": 56,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 56,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 56,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "33_storyTown",
+      "frames": 20,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -0.8,
+            1.2
+          ],
+          "yaw": 14,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "propDrop": {
+            "dropAt": 6,
+            "vx": 2.1,
+            "vz": 3.0,
+            "vy": 5.2,
+            "bounces": 2,
+            "landY": 0.0,
+            "wallZ": 5.6
+          },
+          "clips": [
+            {
+              "clip": "tripFall",
+              "at": 0
+            },
+            {
+              "clip": "panicFlail",
+              "at": 10
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "absolutely_shocked"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            3.2,
+            0.2
+          ],
+          "yaw": -42,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "wishShiver",
+              "at": 6
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dustPuff",
+          "pos": [
+            0.6,
+            0.3,
+            3.0
+          ],
+          "start": 24
+        }
+      ],
+      "camera": {
+        "fov": 49,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              3.8,
+              4.8,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.2,
+              1.6
+            ]
+          },
+          {
+            "f": 20,
+            "pos": [
+              3.0,
+              2.4,
+              9.2
+            ],
+            "target": [
+              1.0,
+              1.2,
+              3.2
+            ],
+            "ease": "easeOutCubic"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 22,
+            "f1": 20,
+            "ampDeg": [
+              1.3,
+              1.0
+            ],
+            "mode": "random"
+          }
+        ]
+      }
+    },
+    {
+      "id": "34_storyTown",
+      "frames": 62,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -0.8,
+            2.0
+          ],
+          "standY": 0.0,
+          "yaw": 12,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "armsUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.8,
+            1.6
+          ],
+          "yaw": -45,
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 15
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            },
+            {
+              "shape": "crate",
+              "pos": [
+                -0.8,
+                0,
+                2.0
+              ],
+              "size": [
+                2.6,
+                2.0,
+                2.6
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 47,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.4,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.4,
+              3.6,
+              1.8
+            ]
+          },
+          {
+            "f": 62,
+            "pos": [
+              -0.6,
+              5.2,
+              10.4
+            ],
+            "target": [
+              0.2,
+              4.2,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "35_storyTown",
+      "frames": 93,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 93,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 93,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "36_storyTown",
+      "frames": 148,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 148,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "37_storyTown",
+      "frames": 108,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 108,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "38_storyTown",
+      "frames": 93,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "laughBounce",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 93,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.85,
+          "spears": 0.15,
+          "mood": "smile",
+          "seed": 1897
+        }
+      ]
+    },
+    {
+      "id": "39_storyTown",
+      "frames": 106,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "laughBounce",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.2,
+            1.8
+          ],
+          "yaw": -42,
+          "clips": [
+            {
+              "clip": "wave",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "glee"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 106,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.85,
+          "spears": 0.15,
+          "mood": "smile",
+          "seed": 1898
+        }
+      ]
+    },
+    {
+      "id": "40_storyTown",
+      "frames": 106,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 106,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "41_storyTown",
+      "frames": 172,
+      "set": "storyTown",
+      "setParams": {
+        "theme": "drumSunrise"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            3.2
+          ],
+          "standY": 2.0,
+          "yaw": 0,
+          "prop": "drumstick",
+          "propHand": "R",
+          "propL": "ironDrum",
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            -3.4,
+            2.4
+          ],
+          "yaw": 36,
+          "clips": [
+            {
+              "clip": "laughBounce",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "glee"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            3.4,
+            2.4
+          ],
+          "yaw": -36,
+          "prop": "lantern",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 8
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "bell",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            },
+            {
+              "shape": "crate",
+              "pos": [
+                0.0,
+                0,
+                3.2
+              ],
+              "size": [
+                2.8,
+                2.0,
+                2.8
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 52,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              5.4,
+              13.5
+            ],
+            "target": [
+              0.0,
+              4.6,
+              2.4
+            ]
+          },
+          {
+            "f": 172,
+            "pos": [
+              0.0,
+              8.6,
+              21.5
+            ],
+            "target": [
+              0.0,
+              5.2,
+              -2.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 34,
+          "area": [
+            -11.5,
+            -5.5,
+            11.5,
+            1.0
+          ],
+          "facing": 0,
+          "cheer": 0.9,
+          "spears": 0.25,
+          "seed": 560
+        }
+      ]
+    }
+  ]
+}
